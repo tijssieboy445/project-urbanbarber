@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="The Urban Barber: strakke coupes, baardverzorging en een urban sfeer in Amsterdam. Loop binnen of bel voor een afspraak.">
+    <title>The Urban Barber — Amsterdam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Anton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="The_Urban_Barber_css.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="The Urban Barber — home">
+        <img class="brand-logo" src="../03_logo/The_Urban_Barber_logo.png" alt="">
+      </a>
+      <input class="menu-checkbox" type="checkbox" id="menu-toggle" aria-label="Navigatiemenu openen of sluiten">
+      <label class="menu-toggle" for="menu-toggle"><span></span><span></span></label>
+      <nav class="primary-nav" id="primary-nav" aria-label="Hoofdnavigatie">
+        <a href="#about">OVER ONS</a>
+        <a href="#styles">KAPSELS</a>
+        <a href="#visit">BEZOEK ONS</a>
+        <a class="nav-booking" href="#booking-modal">MAAK EEN AFSPRAAK</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> JOUW BUURT. JOUW KAPPER.</p>
+          <h1>GOEDE COUPE.<br>GOEDE SFEER.</h1>
+          <p class="hero-description">Meer dan een frisse coupe. Dé plek in de buurt voor strakke kapsels, verzorgde baarden en een goed gesprek. Schuif aan en voel je thuis.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#booking-modal">MAAK EEN AFSPRAAK</a>
+            <a class="text-link" href="#services">BEKIJK DE BEHANDELINGEN</a>
+          </div>
+          <div class="hero-footnote"><span class="location-pin" aria-hidden="true">⌖</span> DE WALLEN 18, AMSTERDAM</div>
+        </div>
+        <div class="hero-image">
+          <img src="../01_nieuwe_sfeerimpressies/01_overzicht_urban_barber.png" alt="Overzicht van de warme, industriële inrichting van The Urban Barber" fetchpriority="high">
+          <div class="image-caption">
+            <span>52°22' N</span>
+            <span>AMSTERDAM</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> DIT DOEN WE</p>
+            <h2>ONZE BEHANDELINGEN.</h2>
+          </div>
+          <p class="section-note">GEEN HAASTWERK. GEEN VERRASSINGEN.<br>GEWOON GOED GEKNIPT.</p>
+        </div>
+        <div class="service-list">
+          <article class="service-row">
+            <span class="service-number">01</span>
+            <div class="service-name"><h3>KLASSIEKE COUPE</h3><p>Een frisse knipbeurt, precies zoals jij 'm wilt.</p></div>
+            <a class="service-book" href="#booking-modal" aria-label="Maak een afspraak voor de klassieke coupe">BEZOEK</a>
+          </article>
+          <article class="service-row">
+            <span class="service-number">02</span>
+            <div class="service-name"><h3>SKIN FADE</h3><p>Strak opgeschoren, mooi overlopend en netjes afgewerkt.</p></div>
+            <a class="service-book" href="#booking-modal" aria-label="Maak een afspraak voor een skin fade">BEZOEK</a>
+          </article>
+          <article class="service-row">
+            <span class="service-number">03</span>
+            <div class="service-name"><h3>BAARD IN MODEL</h3><p>Strak bijgewerkt, mooi in vorm en afgewerkt met een warme handdoek.</p></div>
+            <a class="service-book" href="#booking-modal" aria-label="Maak een afspraak om je baard bij te laten werken">BEZOEK</a>
+          </article>
+          <article class="service-row">
+            <span class="service-number">04</span>
+            <div class="service-name"><h3>COUPE + BAARD</h3><p>Een frisse coupe en baard in model. Alles weer strak.</p></div>
+            <a class="service-book" href="#booking-modal" aria-label="Maak een afspraak voor coupe en baard">BEZOEK</a>
+          </article>
+        </div>
+        <p class="service-footnote">KINDERCOUPES &nbsp;&nbsp; / &nbsp;&nbsp; BINNENLOPEN MAG ALTIJD</p>
+      </section>
+
+      <section class="section styles-section" id="styles">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> VIND JOUW STIJL</p>
+            <h2>VERSE COUPES.</h2>
+          </div>
+          <p class="section-note">VAN KLASSIEK TOT STRAK.<br>ALTIJD OP JOU AFGESTEMD.</p>
+        </div>
+        <div class="haircut-gallery">
+          <article class="haircut-card">
+            <img src="../02_kapsels_eerste_reeks/01_pompadour_fade.png" alt="Pompadour met fade" loading="lazy">
+            <h3>POMPADOUR FADE</h3>
+          </article>
+          <article class="haircut-card">
+            <img src="../02_kapsels_eerste_reeks/02_natuurlijke_golf.png" alt="Natuurlijke golf met opgeschoren zijkanten" loading="lazy">
+            <h3>NATUURLIJKE GOLF</h3>
+          </article>
+          <article class="haircut-card">
+            <img src="../02_kapsels_eerste_reeks/03_strakke_fade.png" alt="Strakke fade" loading="lazy">
+            <h3>STRAKKE FADE</h3>
+          </article>
+          <article class="haircut-card">
+            <img src="../02_kapsels_eerste_reeks/04_krullentaper.png" alt="Krullentaper" loading="lazy">
+            <h3>KRULLEN TAPER</h3>
+          </article>
+          <article class="haircut-card">
+            <img src="../02_kapsels_eerste_reeks/05_slick_back.png" alt="Slick back met fade" loading="lazy">
+            <h3>SLICK BACK</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="manifesto" id="about">
+        <div class="manifesto-image">
+          <img src="../01_nieuwe_sfeerimpressies/03_barberwerkplek.png" alt="Barberwerkplek met leren stoel en warme verlichting" loading="lazy">
+          <span class="photo-label">GOED GEKNIPT. GEEN HAAST.</span>
+        </div>
+        <div class="manifesto-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OVER THE URBAN BARBER</p>
+          <h2>JOUW NIEUWE<br>VASTE PLEK.</h2>
+          <p>We begonnen met twee stoelen, een speaker en een simpel idee: een kapperszaak moet voelen als jouw plek. Kom voor een frisse coupe, blijf voor een praatje en vertrek als jezelf — maar dan nét wat scherper.</p>
+          <p>Inmiddels zijn we heel wat goede coupes en mooie verhalen verder. Schuif aan. Je hoort er meteen bij.</p>
+          <a class="text-link text-link-light" href="#visit">KOM LANGS</a>
+        </div>
+      </section>
+
+      <section class="quote-band">
+        <blockquote>ZE KNIPPEN HET ALTIJD PRECIES GOED.<br>EN DE KOFFIE IS OOK NOG EENS LEKKER.</blockquote>
+        <p>— SEM VAN DER MEER &nbsp; / &nbsp; KLANT SINDS '18</p>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <div class="visit-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> JE BENT WELKOM</p>
+          <h2>LOOP<br>BINNEN.</h2>
+          <p class="visit-address">DE WALLEN 18<br>1012 NX AMSTERDAM</p>
+          <a class="button button-primary" href="https://maps.google.com/?q=De+Wallen+18+Amsterdam" target="_blank" rel="noreferrer">BEKIJK DE ROUTE</a>
+        </div>
+        <div class="visit-details">
+          <div class="hours-card">
+            <div class="details-title"><span>OPENINGSTIJDEN</span><span class="open-label"><i></i> ELKE DAG OPEN</span></div>
+            <div class="hours-row"><span>MAANDAG T/M ZONDAG</span><span>09:00 — 23:00</span></div>
+            <p>BINNENLOPEN MAG · LAATSTE KNIPBEURT 30 MIN. VOOR SLUITING</p>
+          </div>
+          <div class="contact-card">
+            <span>HEB JE EEN VRAAG?</span>
+            <a href="tel:+31205550148">020 555 0148</a>
+            <span>BEL ONS OF LOOP GEWOON EVEN BINNEN.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home" aria-label="The Urban Barber — home"><img class="brand-logo" src="../03_logo/The_Urban_Barber_logo.png" alt=""></a>
+      <span>GOEDE COUPE. GOEDE SFEER. GOED VOOR DE DAG.</span>
+      <div><a href="#services">BEHANDELINGEN</a><a href="#styles">KAPSELS</a><a href="#visit">BEZOEK ONS</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM</a></div>
+      <small>© 2026 THE URBAN BARBER · AMSTERDAM, NL</small>
+    </footer>
+
+    <section class="booking-modal" id="booking-modal" aria-labelledby="booking-title">
+      <a class="modal-backdrop" href="#home" aria-label="Afspraakvenster sluiten"></a>
+      <div class="booking-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> SCHUIF AAN</p>
+        <h2 id="booking-title">RESERVEER JE PLEK.</h2>
+        <p class="booking-intro">Online reserveren kan hier niet. Bel ons, dan zoeken we samen een geschikt moment.</p>
+        <div class="modal-hours">
+          <div><span>ELKE DAG</span><strong>09:00 — 23:00</strong></div>
+        </div>
+        <a class="button button-primary modal-call" href="tel:+31205550148">BEL 020 555 0148</a>
+        <p class="booking-notice">Je bent ook zonder afspraak welkom op De Wallen 18 in Amsterdam.</p>
+        <a class="modal-close" href="#home">TERUG NAAR DE WEBSITE</a>
+      </div>
+    </section>
+  </body>
+</html>
